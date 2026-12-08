@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VSL Machine Pro</title>
+</head>
+<body style="margin:0">
+<!-- =====================================================================
+     VSL MACHINE PRO · SALES PAGE
+     ELEMENTOR: copy EVERYTHING between "COPY FROM HERE" and "COPY UNTIL HERE"
+     into ONE "HTML" widget (full-width section, no padding).
+     Settings to change are in VMP_CONFIG (near the end of this block).
+     ===================================================================== -->
+
+<!-- ========== COPY FROM HERE ========== -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" media="print" onload="this.media='all'">
+<style>
+.vmp{--bg:#EDE9E3;--ink:#1B1714;--muted:#6F655D;--acc:#D9734F;--acc2:#C85A35;--soft:#F8EDE7;--dark:#0D0B0A;--card:#FFFFFF;--line:#E2DBD3;
+  font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.vmp *{box-sizing:border-box;margin:0;padding:0}
+.vmp a{color:inherit;text-decoration:none}
+.vmp .wrap{max-width:560px;margin:0 auto;padding:0 20px}
+.vmp .serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+.vmp .acc{color:var(--acc)}
+.vmp h1,.vmp h2{font-weight:800;letter-spacing:-.035em;line-height:1.04}
+.vmp h1{font-size:clamp(34px,7vw,48px);text-align:center}
+.vmp h2{font-size:clamp(32px,6.4vw,44px)}
+.vmp h2 .serif{font-weight:400;letter-spacing:-.01em}
+.vmp .eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.vmp .lead{color:var(--muted);font-size:17px;margin-top:16px}
+.vmp section{padding:72px 0}
+
+/* ---------- hero + player ---------- */
+.vmp .hero{padding:44px 0 36px;text-align:center}
+.vmp .player{position:relative;width:100%;max-width:380px;aspect-ratio:9/16;margin:26px auto 0;border-radius:24px;overflow:hidden;background:#000;box-shadow:0 30px 70px rgba(40,20,5,.28);user-select:none;-webkit-user-select:none}
+.vmp .under{font-size:14px;color:var(--muted);margin-top:14px}
+
+/* ---------- gated content ---------- */
+.vmp .after{display:none}
+.vmp section,.vmp .offer{content-visibility:auto;contain-intrinsic-size:auto 900px}
+.vmp.unlocked .after{display:block;animation:vmpIn .7s ease both}
+@keyframes vmpIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* ---------- ticket (offer) ---------- */
+.vmp .offer{background:var(--dark);padding:56px 0;background-image:radial-gradient(ellipse at 50% 0%,rgba(217,115,79,.22),transparent 60%)}
+.vmp .ticket{position:relative;background:#FBF8F4;border-radius:24px;padding:22px 24px 26px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.vmp .ticket .badge{background:var(--soft);border:1px solid #F0CDBE;border-radius:14px;padding:12px 14px;font-size:13.5px}
+.vmp .ticket .badge b{color:var(--acc2);font-weight:800;display:block;font-size:14.5px}
+.vmp .ticket .badge s{color:var(--muted)}
+.vmp .ticket .head{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.vmp .ticket .head h3{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.vmp .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.vmp .checks{list-style:none;display:grid;gap:11px;font-size:16px}
+.vmp .checks li{display:flex;gap:12px;align-items:flex-start}
+.vmp .checks li:before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--acc);color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.vmp .ticket .note{display:flex;gap:10px;font-size:13.5px;color:var(--muted);margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.vmp .ticket .note b{color:var(--ink)}
+.vmp .perf{position:relative;margin:22px -24px;border-top:2px dashed var(--line)}
+.vmp .perf:before,.vmp .perf:after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--dark)}
+.vmp .perf:before{left:-12px}.vmp .perf:after{right:-12px}
+.vmp .price{text-align:center}
+.vmp .price .num{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:96px;line-height:1;letter-spacing:-.02em}
+.vmp .price .num small{font-size:44px;vertical-align:28px;margin-right:4px}
+.vmp .hl{display:inline-block;background:linear-gradient(transparent 55%,#FFE27A 55%);font-weight:800;font-size:15px;padding:0 4px;margin-top:6px}
+.vmp .btn{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;background:var(--acc);color:#fff!important;font-weight:800;font-size:18px;padding:19px 22px;border-radius:16px;box-shadow:0 6px 0 var(--acc2),0 18px 40px rgba(217,115,79,.35);transition:transform .12s;margin-top:22px;text-align:center}
+.vmp .btn:hover{transform:translateY(-2px)}
+.vmp .trust{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:14px}
+
+/* ---------- flow diagram ---------- */
+.vmp .flow{margin-top:34px}
+.vmp .bubblebox{background:var(--card);border-radius:22px;padding:18px 20px;box-shadow:0 10px 30px rgba(60,30,10,.07)}
+.vmp .bubble{margin-left:auto;width:max-content;max-width:90%;background:var(--acc);color:#fff;font-weight:800;font-size:17px;padding:12px 18px;border-radius:16px 16px 4px 16px}
+.vmp .sent{text-align:right;font-size:12px;color:var(--muted);margin-top:6px}
+.vmp .bubblebox p{font-size:15px;color:var(--muted);margin-top:12px}
+.vmp .link{position:relative;height:48px;margin-left:50%;border-left:2px dashed #E3A58C}
+.vmp .link span{position:absolute;left:12px;top:14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--muted);white-space:nowrap}
+.vmp .link:after{content:"";position:absolute;left:-6px;bottom:-5px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.vmp .claude{background:var(--dark);color:#fff;border-radius:24px;padding:22px;background-image:radial-gradient(circle at 90% 0%,rgba(217,115,79,.35),transparent 45%)}
+.vmp .claude .logo{font-family:"Instrument Serif",Georgia,serif;font-size:26px}
+.vmp .claude .logo b{color:var(--acc);font-family:inherit;font-weight:900;margin-right:6px}
+.vmp .claude h4{font-size:21px;font-weight:800;margin:6px 0 4px;letter-spacing:-.01em}
+.vmp .claude p{color:#B9AEA3;font-size:15px}
+.vmp .inner{background:var(--acc);border-radius:18px;padding:18px;margin-top:18px}
+.vmp .tag{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.2);padding:4px 10px;border-radius:99px}
+.vmp .inner h5{font-size:20px;font-weight:800;margin:10px 0 4px}
+.vmp .inner ul{padding-left:18px;font-size:14.5px;display:grid;gap:6px;margin-top:8px}
+.vmp .tools{display:grid;gap:10px}
+.vmp .tool{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:14px 18px;box-shadow:0 8px 24px rgba(60,30,10,.06)}
+.vmp .tool b{display:block;font-size:16px}
+.vmp .tool small{color:var(--muted);font-size:13.5px}
+.vmp .tool .brand{font-weight:900;font-size:15px;letter-spacing:-.01em;white-space:nowrap;text-align:right}
+.vmp .fine{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
+.vmp .result{display:flex;gap:16px;align-items:center;border:2px solid var(--acc);background:var(--card);border-radius:22px;padding:16px;box-shadow:0 16px 40px rgba(217,115,79,.16)}
+.vmp .result img{width:84px;height:150px;object-fit:cover;border-radius:12px;flex:0 0 auto}
+.vmp .result h4{font-size:20px;font-weight:800;letter-spacing:-.01em;margin:4px 0}
+.vmp .result p{color:var(--muted);font-size:15px}
+.vmp .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.vmp .chips span{font-size:13.5px;border:1px solid var(--line);background:#F6F2ED;border-radius:99px;padding:7px 13px}
+
+/* ---------- steps ---------- */
+.vmp .steps{margin-top:30px;display:grid}
+.vmp .step{display:grid;grid-template-columns:44px 1fr;gap:12px;position:relative;padding-bottom:26px}
+.vmp .step:not(:last-child):before{content:"";position:absolute;left:18px;top:52px;bottom:6px;border-left:2px dashed #E3A58C}
+.vmp .step .n{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:48px;line-height:1;color:var(--acc)}
+.vmp .step h4{font-size:18px;font-weight:800;margin-top:8px}
+.vmp .step p{color:var(--muted);font-size:15px;margin-top:4px}
+.vmp .term{background:#151210;color:#EDE6DE;border-radius:12px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;padding:13px 16px;margin:10px 0 6px;box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.vmp .term b{color:var(--acc)}
+.vmp .term i{display:inline-block;width:9px;height:17px;background:var(--acc);vertical-align:-3px;margin-left:4px;animation:vmpBlink 1s steps(1) infinite}
+@keyframes vmpBlink{50%{opacity:0}}
+
+/* ---------- alternatives ---------- */
+.vmp .alts{display:grid;gap:14px;margin-top:28px}
+.vmp .alt{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(60,30,10,.07)}
+.vmp .alt .top{padding:18px 20px}
+.vmp .alt .top .mono:before{content:"✕  "}
+.vmp .alt h4{font-size:19px;font-weight:800;margin:6px 0 4px;letter-spacing:-.01em}
+.vmp .alt .top p{color:var(--muted);font-size:15px}
+.vmp .alt .fix{background:var(--soft);border-top:1px solid #F3DDD3;padding:14px 20px;font-size:15px;display:flex;gap:10px}
+.vmp .alt .fix:before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--acc);color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.vmp .alt .fix b{color:var(--acc2)}
+
+/* ---------- guarantee ---------- */
+.vmp .guar{background:var(--acc);text-align:center;color:var(--ink)}
+.vmp .seal{position:relative;width:150px;height:150px;margin:0 auto 18px}
+.vmp .seal svg{position:absolute;inset:0;animation:vmpSpin 18s linear infinite}
+.vmp .seal .core{position:absolute;inset:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.vmp .seal .core b{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:54px;line-height:.9}
+.vmp .seal .core small{font-size:12px;font-weight:700}
+@keyframes vmpSpin{to{transform:rotate(360deg)}}
+.vmp .guar h2{font-size:40px}
+.vmp .guar p{max-width:400px;margin:12px auto 0;font-size:16px}
+
+/* ---------- who / needs ---------- */
+.vmp .box{background:var(--card);border-radius:20px;padding:22px;box-shadow:0 10px 30px rgba(60,30,10,.07);margin-top:16px}
+.vmp .box h4{font-size:18px;font-weight:800;margin-bottom:12px}
+.vmp .box.no{background:#F4F0EB;box-shadow:none;border:1px solid var(--line)}
+.vmp .box.no .checks li{color:var(--muted)}
+.vmp .box.no .checks li:before{content:"✕";background:#B5ACA4}
+.vmp .box .checks{font-size:15px}
+.vmp .needs .checks li:before{content:"•";background:var(--ink)}
+
+/* ---------- faq ---------- */
+.vmp .faq{margin-top:24px;border-top:2px solid var(--ink)}
+.vmp .faq details{border-bottom:1px solid var(--line)}
+.vmp .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:19px 0;font-weight:700;font-size:16px}
+.vmp .faq summary::-webkit-details-marker{display:none}
+.vmp .faq summary:after{content:"+";flex:0 0 28px;height:28px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:20px;transition:transform .2s}
+.vmp .faq details[open] summary:after{transform:rotate(45deg)}
+.vmp .faq details p{color:var(--muted);font-size:15px;padding:0 0 18px}
+
+/* ---------- final ---------- */
+.vmp .final{background:var(--dark);color:#fff;text-align:center;background-image:radial-gradient(ellipse at 50% 0%,rgba(217,115,79,.25),transparent 55%);padding-bottom:130px}
+.vmp .final h2 .serif{color:#E48C6A}
+.vmp .final .trust{color:#9B9188}
+.vmp .ps{text-align:left;border-top:1px solid #2A2420;margin-top:40px;padding-top:26px;color:#D8D0C8;font-size:15.5px}
+.vmp .sign{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:42px;color:#E48C6A;margin-top:10px}
+.vmp .foot{font-size:12px;color:#7A7068;margin-top:34px;line-height:1.5}
+
+/* ---------- sticky bar ---------- */
+.vmp .sticky{position:fixed;left:50%;bottom:12px;width:calc(100% - 24px);max-width:536px;transform:translate(-50%,140%);transition:transform .35s ease;z-index:9999;background:#151210;color:#fff;border-radius:18px;padding:12px 12px 12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.vmp.unlocked.scrolled .sticky{transform:translate(-50%,0)}
+.vmp .sticky b{font-size:18px;display:block}
+.vmp .sticky small{font-size:12px;color:#A99E95}
+.vmp .sticky a{background:var(--acc);color:#fff!important;font-weight:800;font-size:15px;padding:13px 18px;border-radius:12px;white-space:nowrap}
+@media (min-width:900px){.vmp section{padding:90px 0}.vmp .hero{padding-top:60px}}
+</style>
+
+<div class="vmp" id="vmp">
+
+  <!-- ===================== HERO + VSL ===================== -->
+  <div class="hero">
+    <div class="wrap">
+      <h1>Así se va a ver <span class="acc">la VSL de tu producto.</span></h1>
+      <div class="player" id="vmpPlayer">
+        <video id="vmpVideo" src="vsl-es.mp4" poster="vsl-capa.jpg" playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;cursor:pointer"></video><button id="vmpPlay" type="button" aria-label="Reproducir" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86px;height:86px;border:0;border-radius:50%;background:#D9734F;color:#fff;font-size:34px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.4)">▶</button>
+      </div>
+      <p class="under">Mira hasta el final: ahí te muestro cómo conseguir la tuya.</p>
+    </div>
+  </div>
+
+  <div class="after">
+
+  <!-- ===================== OFFER TICKET ===================== -->
+  <div class="offer" id="vmpOffer">
+    <div class="wrap">
+      <div class="ticket">
+        <div class="badge"><b>✓ Hecha para tu producto · sin cámara, sin editor</b>En lugar de <s>pagarle a un editor por cada VSL</s> o perder horas editando video</div>
+        <div class="head"><h3>VSL Machine Pro</h3><span class="mono">Pago único</span></div>
+        <ul class="checks">
+          <li>La máquina que hizo esta VSL, en tu propia computadora</li>
+          <li>Instalación guiada por Claude, en español sencillo</li>
+          <li>Un video paso a paso: de cero a tu primera VSL</li>
+          <li>Todas las VSL y versiones que quieras</li>
+          <li>Futuras actualizaciones de la máquina</li>
+        </ul>
+        <div class="note"><span>ⓘ</span><span>La máquina es un pago único. Las herramientas que usa (<b>la app de Claude y ElevenLabs</b>, más HeyGen, Higgsfield o fal como opción) van en tus propias cuentas y <b>se pagan aparte</b>.</span></div>
+        <div class="perf"></div>
+        <div class="price">
+          <div class="num"><small>US$</small>9<span class="acc">.</span></div>
+          <span class="hl">pago único · acceso inmediato</span>
+        </div>
+        <a class="btn vmp-buy" href="#">Quiero VSL Machine Pro →</a>
+        <div class="trust"><span>🛡 Garantía de 7 días</span><span>🔒 Pago seguro con Hotmart</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== WHAT IT IS ===================== -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Qué es VSL Machine Pro</div>
+      <h2>Un estudio de VSL completo, <span class="serif">dirigido por Claude.</span></h2>
+      <p class="lead">VSL Machine Pro es un kit listo que abres en la app de Claude, en tu propia computadora. Adentro está todo mi método de VSL. Con él, Claude se vuelve el director: llama a cada herramienta en el momento justo, arma el video escena por escena y te entrega el archivo terminado.</p>
+
+      <div class="flow">
+        <div class="bubblebox">
+          <div class="mono">Tú</div>
+          <div class="bubble" style="margin-top:10px">Haz una VSL para mi producto.</div>
+          <div class="sent">enviado ✓✓</div>
+          <p>Tú pides y apruebas, en una conversación normal. Nada más.</p>
+        </div>
+        <div class="link"><span>Claude recibe el pedido</span></div>
+        <div class="claude">
+          <div class="logo"><b>✳</b>Claude</div>
+          <div class="mono" style="color:#E48C6A;margin-top:10px">El director</div>
+          <h4>Maneja todo, del guion al video terminado.</h4>
+          <p>Solo, Claude no sabe hacer una VSL. Con la máquina abierta, sigue el método paso a paso.</p>
+          <div class="inner">
+            <span class="tag">Esto es lo que recibes</span>
+            <h5>VSL Machine Pro</h5>
+            <ul>
+              <li>Instalación guiada: escribes "empezar" y él prepara tu computadora</li>
+              <li>Cada escena dirigida: cuándo mostrar tu cara, el texto en movimiento, las imágenes</li>
+              <li>Una edición con el ritmo, los subtítulos y el sonido de una VSL profesional</li>
+              <li>Todo lo que aprendí a golpes, ya incluido</li>
+            </ul>
+          </div>
+        </div>
+        <div class="link"><span>llama a cada herramienta</span></div>
+        <div class="tools">
+          <div class="tool"><div><b>Tu voz</b><small>clonada, diciendo todo el guion</small></div><span class="brand">ElevenLabs</span></div>
+          <div class="tool"><div><b>Tu cara</b><small>tu avatar hablando, con los labios sincronizados</small></div><span class="brand">HeyGen <small>o</small> fal</span></div>
+          <div class="tool"><div><b>La edición</b><small>texto en movimiento, subtítulos, sonido y el video final</small></div><span class="brand">Remotion</span></div>
+        </div>
+        <p class="fine">Remotion viene dentro de la máquina. La app de Claude, ElevenLabs y HeyGen o fal se pagan aparte, y Claude conecta tus cuentas contigo durante la instalación.</p>
+        <div class="link"><span>y te entrega</span></div>
+        <div class="result">
+          <img class="vmp-poster" alt="Una VSL hecha con VSL Machine Pro">
+          <div><div class="eyebrow" style="margin:0">Resultado</div><h4>Tu VSL, lista para publicar.</h4><p>Con tu voz y tu cara, igual a la que acabas de ver.</p></div>
+        </div>
+      </div>
+
+      <h4 style="margin-top:30px;font-size:16px">También incluye:</h4>
+      <div class="chips">
+        <span>La VSL de ejemplo completa</span><span>17 tipos de escena</span><span>Más de 190 efectos de sonido y pistas de música</span><span>Subtítulos automáticos</span><span>Vertical 9:16 y horizontal 16:9</span><span>Audio masterizado a -14 LUFS</span><span>Cambias una escena y solo se rehace esa parte</span><span>Futuras actualizaciones</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AFTER YOU BUY ===================== -->
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <h2>Qué pasa <span class="serif">después de comprar.</span></h2>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><div><h4>El acceso llega a tu correo</h4><p>En el área de miembros de Hotmart encuentras el video paso a paso y la máquina para descargar.</p></div></div>
+        <div class="step"><div class="n">2</div><div><h4>Descomprímela y abre la carpeta en la app de Claude</h4><p>Una sola carpeta, abierta en la pestaña Code de la app de Claude. Sin instaladores complicados.</p></div></div>
+        <div class="step"><div class="n">3</div><div><h4>Escribes una palabra y Claude se encarga</h4><div class="term"><b>&gt;</b> empezar<i></i></div><p>Revisa tu computadora, instala lo que falta, conecta tus cuentas, te guía en una grabación de 1 minuto y clona tu voz. Todo en español sencillo.</p></div></div>
+        <div class="step"><div class="n">4</div><div><h4>Aprende tu marca</h4><p>Te pregunta por tu producto, tu público, tu tono y tu estilo. Después, cada VSL ya suena como tú.</p></div></div>
+        <div class="step"><div class="n">5</div><div><h4>Pides tu VSL</h4><div class="term"><b>&gt;</b> haz una VSL para mi producto<i></i></div><p>¿No tienes guion? Lo escribe contigo, con 3 ganchos para elegir. Te muestra una vista previa gratis, te dice el costo antes de gastar y te entrega el video terminado.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ALTERNATIVES ===================== -->
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <h2>¿Hay <span class="serif">otra forma?</span></h2>
+      <p class="lead">Sí. Mira dónde te deja cada camino y qué cambia con la máquina.</p>
+      <div class="alts">
+        <div class="alt"><div class="top"><div class="mono">Grabar y editar tú</div><h4>Horas frente a la cámara y editando</h4><p>Grabas, te equivocas, grabas otra vez, cortas pedazo por pedazo. Y con cada versión nueva, todo de nuevo.</p></div><div class="fix"><span><b>Con VSL Machine Pro:</b> grabas un minuto, una sola vez. Desde ahí, solo pides el video.</span></div></div>
+        <div class="alt"><div class="top"><div class="mono">Contratar un editor</div><h4>Pagas por cada VSL</h4><p>Y esperas días. ¿Quieres probar otro inicio o cambiar el precio? Pagas otra vez.</p></div><div class="fix"><span><b>Con VSL Machine Pro:</b> US$9, una vez. Todas las VSL y versiones que quieras, y solo se rehace la parte que cambias.</span></div></div>
+        <div class="alt"><div class="top"><div class="mono">Una app de avatar sola</div><h4>Recibes una cara hablando, y nada más</h4><p>Las escenas, el texto, los subtítulos, el sonido y la edición siguen siendo cosa tuya.</p></div><div class="fix"><span><b>Con VSL Machine Pro:</b> el avatar es una pieza. Claude arma toda la VSL alrededor.</span></div></div>
+        <div class="alt"><div class="top"><div class="mono">Un curso de edición</div><h4>Enseña un poco de todo</h4><p>Reels, clips, contenido. Estudias, y después todavía tienes que descubrir cómo se hace una VSL.</p></div><div class="fix"><span><b>Con VSL Machine Pro:</b> hace una sola cosa, VSL, con el método incluido. No estudias edición: pides el video.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GUARANTEE ===================== -->
+  <section class="guar">
+    <div class="wrap">
+      <div class="seal">
+        <svg viewBox="0 0 150 150"><defs><path id="vmpCircle" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="3.2" fill="#1B1714"><textPath href="#vmpCircle">GARANTÍA DE 7 DÍAS · REEMBOLSO · 7 DÍAS ·</textPath></text></svg>
+        <div class="core"><b>7</b><small>días</small></div>
+      </div>
+      <h2>Pruébala sin riesgo.</h2>
+      <p>Entra, instálala, haz tu VSL. Si no es para ti, pide el reembolso dentro de 7 días por Hotmart y recibes tu dinero de vuelta.</p>
+    </div>
+  </section>
+
+  <!-- ===================== WHO + NEEDS ===================== -->
+  <section>
+    <div class="wrap">
+      <h2>Para quién <span class="serif">es.</span></h2>
+      <div class="box"><h4>Es para ti si</h4><ul class="checks">
+        <li>Tienes un producto que se vende sin VSL, o con una vieja que no volviste a tocar.</li>
+        <li>Te trabas frente a la cámara: tomas malas, grabar una y otra vez.</li>
+        <li>Viste lo que cobra un editor y sigues dejando tu VSL para después.</li>
+        <li>Quieres probar otro gancho, oferta o precio sin rehacer todo.</li>
+        <li>Haces anuncios y necesitas versiones vertical y horizontal de la misma VSL.</li>
+      </ul></div>
+      <div class="box no"><h4>No es para ti si</h4><ul class="checks">
+        <li>Todavía no tienes nada que vender.</li>
+        <li>Quieres editar Reels y contenido: la máquina solo hace VSL.</li>
+        <li>Esperas apretar un botón y no mirar nunca más: igual apruebas y pides cambios, como con un editor.</li>
+        <li>Crees que los US$9 incluyen tu plan de Claude y los créditos de IA: la máquina es el sistema en tu computadora, y las herramientas que usa se pagan aparte, directo a cada una.</li>
+      </ul></div>
+
+      <h2 style="margin-top:64px">Lo que <span class="serif">necesitas.</span></h2>
+      <div class="box needs"><ul class="checks">
+        <li>Una computadora Mac, Windows o Linux con 8 GB de RAM y unos 10 GB libres</li>
+        <li>La app de Claude con un plan de pago (Pro o Max)</li>
+        <li>ElevenLabs, plan Starter o superior, para clonar tu voz</li>
+        <li>Opcional, pagas por uso: HeyGen para tu avatar, Higgsfield o fal para imágenes y B-roll</li>
+      </ul><p class="fine" style="text-align:left;margin-top:14px">La máquina siempre te muestra la cuenta y espera tu OK antes de gastar un centavo.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <h2>Preguntas.</h2>
+      <div class="faq">
+        <details><summary>¿Necesito saber programar?</summary><p>No. Claude instala lo que falta y te habla en lenguaje sencillo. Tú pides, revisas y apruebas.</p></details>
+        <details><summary>¿Funciona en mi computadora?</summary><p>Funciona en Mac, Windows y Linux, con 8 GB de RAM y unos 10 GB de espacio libre.</p></details>
+        <details><summary>¿Pago otras herramientas además de los US$9?</summary><p>Sí. La app de Claude necesita un plan de pago (Pro o Max), y ElevenLabs el plan Starter o superior para tu voz clonada. HeyGen, Higgsfield y fal son opcionales y se pagan por uso. La máquina muestra el costo antes de gastar.</p></details>
+        <details><summary>¿Quién escribe el guion?</summary><p>Tú y Claude, juntos. Te pregunta por tu oferta, te da 3 ganchos para elegir y tú apruebas el texto final antes de crear nada.</p></details>
+        <details><summary>¿Tengo que grabar algo?</summary><p>Un minuto tuyo, una sola vez. De ahí salen tu voz clonada y tu avatar. Después, cada VSL sale directo de un guion.</p></details>
+        <details><summary>¿Puedo hacer otras versiones?</summary><p>Sí, todas las que quieras. Cambias el gancho, el precio o una escena, y solo se rehace esa parte.</p></details>
+        <details><summary>¿Vertical u horizontal?</summary><p>Los dos. Vertical 9:16 para anuncios, Reels y TikTok, y horizontal 16:9 para páginas de venta y YouTube.</p></details>
+        <details><summary>¿Puedo usar la VSL en anuncios?</summary><p>Sí, el video es tuyo. Solo sigue las reglas de tu plataforma sobre contenido hecho con IA.</p></details>
+        <details><summary>¿Sirve para mi nicho?</summary><p>Fue hecha para marketers, coaches, creadores de cursos, afiliados y pequeños negocios. El guion se arma con tu propia oferta, así que encaja con tu producto.</p></details>
+        <details><summary>¿Es una suscripción?</summary><p>No. US$9 una sola vez por la máquina, con las actualizaciones incluidas.</p></details>
+        <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días. Pides el reembolso por Hotmart y recibes tu dinero de vuelta.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL ===================== -->
+  <section class="final">
+    <div class="wrap">
+      <h2>Tu próxima VSL<br><span class="serif">puede salir directo de un guion.</span></h2>
+      <a class="btn vmp-buy" href="#" style="margin-top:30px">Quiero VSL Machine Pro →</a>
+      <div class="trust"><span>US$9 pago único</span><span>Garantía de 7 días</span></div>
+      <div class="ps"><b>P.D.:</b> si llegaste hasta aquí, el video de arriba ya hizo su trabajo. Imagina tu producto con una VSL así.<div class="sign">Emerson</div></div>
+      <div class="foot">VSL Machine Pro · Emerson Ribeiro<br>VSL Machine Pro es un producto independiente, sin afiliación con Anthropic, ElevenLabs, HeyGen, Higgsfield, fal ni Remotion.</div>
+    </div>
+  </section>
+
+  </div><!-- /after -->
+
+  <div class="sticky"><div><b>US$9</b><small>pago único · garantía de 7 días</small></div><a class="vmp-buy" href="#">Quiero la máquina</a></div>
+</div>
+
+<script>
+/* ================= SETTINGS (change here) ================= */
+var VMP_CONFIG = {
+  // el video es el archivo vsl-es.mp4, en la misma carpeta
+  posterUrl: "vsl-capa.jpg",   // image in the "Result" card (leave as is to hide it)
+  checkoutUrl: "https://pay.hotmart.com/COLE-AQUI-SEU-CHECKOUT", // TROQUE pelo link de US$9 da Hotmart
+  unlockAt: 131,      // second of the video when the offer appears (the price scene)
+  gate: true,         // false = show the offer from the start
+  storageKey: "vmp_es_state_v1"
+};
+/* ========================================================== */
+(function () {
+  var C = VMP_CONFIG, root = document.getElementById("vmp"), box = document.getElementById("vmpPlayer");
+  // test helper: add ?vmpreset to the page address to lock the offer again
+  if (/[?&]vmpreset/.test(location.search)) { try { localStorage.removeItem(C.storageKey); } catch (e) {} }
+  var state = {}; try { state = JSON.parse(localStorage.getItem(C.storageKey) || "{}"); } catch (e) {}
+  function save() { try { localStorage.setItem(C.storageKey, JSON.stringify(state)); } catch (e) {} }
+
+  document.querySelectorAll(".vmp-buy").forEach(function (a) { a.href = C.checkoutUrl; });
+  document.querySelectorAll(".vmp-poster").forEach(function (img) { if (/COLE-AQUI/.test(C.posterUrl)) img.style.display = "none"; else img.src = C.posterUrl; });
+
+  var open = false;
+  function unlock() { if (open) return; open = true; root.classList.add("unlocked"); state.unlocked = true; save(); }
+  if (!C.gate || state.unlocked) unlock();
+  var v = document.getElementById("vmpVideo"), play = document.getElementById("vmpPlay");
+  function toggle() { if (v.paused) v.play(); else v.pause(); }
+  v.addEventListener("click", toggle); play.addEventListener("click", toggle);
+  v.addEventListener("play", function () { play.style.display = "none"; });
+  v.addEventListener("pause", function () { play.style.display = ""; });
+  v.addEventListener("timeupdate", function () { if (v.currentTime >= C.unlockAt) unlock(); });
+  v.addEventListener("ended", function () { unlock(); setTimeout(function () { var o = document.getElementById("vmpOffer"); if (o) o.scrollIntoView({ behavior: "smooth" }); }, 900); });
+
+  // sticky price bar after the visitor scrolls past the video
+  var tick = false;
+  window.addEventListener("scroll", function () {
+    if (tick) return; tick = true;
+    requestAnimationFrame(function () { root.classList.toggle("scrolled", box.getBoundingClientRect().bottom < 0); tick = false; });
+  }, { passive: true });
+})();
+</script>
+<script>
+(function () {
+  try {
+    var q = new URLSearchParams(location.search), k = 'mr_sck';
+    var v = q.get('sck');
+    if (!v) {
+      var id = function (n) { var x = q.get(n); if (!x) return ''; var p = x.split('|'); return p[p.length - 1].replace(/[^0-9]/g, ''); };
+      var c = id('utm_campaign'), m = id('utm_medium'), a = id('utm_content');
+      if (c || m || a) v = [c, m, a].join('_');
+    }
+    if (v) sessionStorage.setItem(k, v);
+    v = v || sessionStorage.getItem(k);
+    if (!v) return;
+    function ajusta(a) {
+      try {
+        var u = new URL(a.href, location.href);
+        if (!/(^|\.)hotmart\.com$/i.test(u.hostname)) return;
+        if (!u.searchParams.has('sck')) { u.searchParams.set('sck', v); a.href = u.toString(); }
+      } catch (e) {}
+    }
+    function varre() { var as = document.querySelectorAll('a[href]'); for (var i = 0; i < as.length; i++) ajusta(as[i]); }
+    varre();
+    new MutationObserver(varre).observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (a) ajusta(a); }, true);
+  } catch (e) {}
+})();
+</script>
+<!-- ========== COPY UNTIL HERE ========== -->
+</body>
+</html>

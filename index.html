@@ -175,7 +175,7 @@
     <div class="wrap">
       <h1>Así se va a ver <span class="acc">la VSL de tu producto.</span></h1>
       <div class="player" id="vmpPlayer">
-        <video id="vmpVideo" src="vsl-es.mp4" poster="vsl-capa.jpg" playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;cursor:pointer"></video><button id="vmpPlay" type="button" aria-label="Reproducir" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86px;height:86px;border:0;border-radius:50%;background:#D9734F;color:#fff;font-size:34px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.4)">▶</button>
+        <iframe id="panda-b2b3f342-3e00-43c0-a2f2-1ff462dad6e2" src="https://player-vz-d2ef395b-9a3.tv.pandavideo.com.br/embed/?v=b2b3f342-3e00-43c0-a2f2-1ff462dad6e2" title="VSL" style="border:none;position:absolute;top:0;left:0;width:100%;height:100%" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen fetchpriority="high"></iframe>
       </div>
       <p class="under">Mira hasta el final: ahí te muestro cómo conseguir la tuya.</p>
     </div>
@@ -367,7 +367,7 @@
 <script>
 /* ================= SETTINGS (change here) ================= */
 var VMP_CONFIG = {
-  // el video es el archivo vsl-es.mp4, en la misma carpeta
+  // el video está en Panda (iframe de arriba)
   posterUrl: "vsl-capa.jpg",   // image in the "Result" card (leave as is to hide it)
   checkoutUrl: "https://pay.hotmart.com/COLE-AQUI-SEU-CHECKOUT", // TROQUE pelo link de US$9 da Hotmart
   unlockAt: 131,      // second of the video when the offer appears (the price scene)
@@ -388,13 +388,13 @@ var VMP_CONFIG = {
   var open = false;
   function unlock() { if (open) return; open = true; root.classList.add("unlocked"); state.unlocked = true; save(); }
   if (!C.gate || state.unlocked) unlock();
-  var v = document.getElementById("vmpVideo"), play = document.getElementById("vmpPlay");
-  function toggle() { if (v.paused) v.play(); else v.pause(); }
-  v.addEventListener("click", toggle); play.addEventListener("click", toggle);
-  v.addEventListener("play", function () { play.style.display = "none"; });
-  v.addEventListener("pause", function () { play.style.display = ""; });
-  v.addEventListener("timeupdate", function () { if (v.currentTime >= C.unlockAt) unlock(); });
-  v.addEventListener("ended", function () { unlock(); setTimeout(function () { var o = document.getElementById("vmpOffer"); if (o) o.scrollIntoView({ behavior: "smooth" }); }, 900); });
+  // video en Panda: la oferta aparece en el segundo unlockAt
+  var done = false;
+  window.addEventListener("message", function (e) {
+    if (!/\.pandavideo\.com(\.br)?$/.test(e.origin) || !e.data) return;
+    if (e.data.message === "panda_timeupdate" && e.data.currentTime >= C.unlockAt) unlock();
+    if (e.data.message === "panda_ended" && !done) { done = true; unlock(); setTimeout(function () { var o = document.getElementById("vmpOffer"); if (o) o.scrollIntoView({ behavior: "smooth" }); }, 900); }
+  });
 
   // sticky price bar after the visitor scrolls past the video
   var tick = false;
